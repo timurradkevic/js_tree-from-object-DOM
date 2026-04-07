@@ -1,0 +1,2 @@
+"use strict";var food={Drink:{Wine:{},Schnaps:{}},Fruit:{Red:{Cherry:{},Strawberry:{}},Yellow:{Banana:{},Pineapple:{}}}},tree=document.querySelector("#tree");function createTree(e,t){if(0!==Object.keys(t).length){var r=document.createElement("ul");for(var n in e.appendChild(r),t){var a=document.createElement("li");a.textContent=n,Object.keys(t[n]).length>0&&createTree(a,t[n]),r.appendChild(a)}}}createTree(tree,food);
+//# sourceMappingURL=js_tree-from-object-DOM.7b228104.js.map
